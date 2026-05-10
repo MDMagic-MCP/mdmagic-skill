@@ -1,6 +1,6 @@
 ---
 name: mdmagic-documents
-description: Convert markdown into professional DOCX, PDF, and HTML files using MDMagic's 15 designer-built templates. Use when the user wants to produce a formatted document — board pack, legal contract, API reference, wedding invitation, code documentation, or any markdown output that needs more polish than a plain export. Requires the MDMagic MCP server (@mdmagic/mcp-server) to be configured.
+description: Convert markdown into professional DOCX, PDF, and HTML using the user's own Word templates (their letterhead, branding, fonts) or one of MDMagic's 15 designer-built templates. Use when the user wants a polished document — board pack, legal contract, API reference, wedding invitation, code documentation, branded report — anything that needs more than a plain markdown export. Requires the MDMagic MCP server (@mdmagic/mcp-server) to be configured.
 ---
 
 # MDMagic — Markdown to professional documents

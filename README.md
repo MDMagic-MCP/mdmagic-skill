@@ -1,6 +1,6 @@
 # MDMagic Claude Skill
 
-A Claude Skill that teaches Claude how to convert markdown into professional documents using **MDMagic** — DOCX, PDF, and HTML output with 15 designer-built templates.
+A Claude Skill that teaches Claude how to convert markdown into professional documents using **MDMagic** — DOCX, PDF, and HTML output using your own Word templates (your letterhead, your branding, your fonts) or any of 15 designer-built templates.
 
 ## What this skill does
 
