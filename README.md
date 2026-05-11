@@ -26,7 +26,7 @@ This skill is a **wrapper around the MDMagic MCP server**. You need the MCP serv
      "mcpServers": {
        "mdmagic": {
          "command": "npx",
-         "args": ["-y", "@mdmagic/mcp-server"],
+         "args": ["-y", "@mdmagic/mcp-server@latest"],
          "env": {
            "MDMAGIC_API_KEY": "mdmagic-xxxxxxxxxxxxxxxx"
          }
